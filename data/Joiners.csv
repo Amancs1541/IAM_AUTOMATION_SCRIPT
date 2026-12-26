@@ -1,0 +1,5 @@
+EmployeeId,FirstName,LastName,Department,JobTitle,UsageLocation,Status,StartDate,ManagerEmployeeId,ApprovalStatus,TicketId
+RB1007,Thomas,Hoffmann,Engineering,Robotics Engineer,DE,Active,2027-01-01,RB1003,Approved,HR-2027-001
+RB1009,Nina,Braun,Finance,Financial Analyst,DE,Active,2027-02-01,RB1005,Pending,HR-2027-002
+RB1010,Michael,Fischer,IT,System Engineer,DE,Active,2027-02-01,RB1003,Approved,HR-2027-003
+RB1011,Peter,Wolf,Legal,Legal Specialist,DE,Active,2027-02-01,RB1005,Approved,HR-2027-004

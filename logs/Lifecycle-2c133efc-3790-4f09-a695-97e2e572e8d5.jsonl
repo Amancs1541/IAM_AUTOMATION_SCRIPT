@@ -1,0 +1,3 @@
+{"Timestamp":"2026-12-26T13:47:05.1104352Z","RunId":"2c133efc-3790-4f09-a695-97e2e572e8d5","Level":"INFO","EmployeeId":"","Message":"Lifecycle planning started"}
+{"Timestamp":"2026-12-26T13:47:05.2852720Z","RunId":"2c133efc-3790-4f09-a695-97e2e572e8d5","Level":"INFO","EmployeeId":"","Message":"Live Graph directory retrieved"}
+{"Timestamp":"2026-12-26T13:47:05.2914040Z","RunId":"2c133efc-3790-4f09-a695-97e2e572e8d5","Level":"ERROR","EmployeeId":"","Message":"Unable to initialize lifecycle engine"}

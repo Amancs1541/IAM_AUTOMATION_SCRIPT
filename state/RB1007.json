@@ -1,0 +1,15 @@
+{
+  "TenantId": "54b746bb-e169-4492-bc08-fd490ada20ac",
+  "EmployeeId": "RB1007",
+  "TicketId": "HR-2027-001",
+  "UserId": "723c459c-5f9e-4a35-b711-6b112bcb1cb7",
+  "UPN": "thomas.hoffmann@Cloverx123.onmicrosoft.com",
+  "Department": "Engineering",
+  "ManagerId": "e2596859-134d-44b9-860d-c6332b49bb96",
+  "GroupIds": [
+    "ee803f5e-41cd-400d-8c67-00aa67b5b645",
+    "ee3a28a8-b0ac-474b-b041-defdab97492d"
+  ],
+  "StartDate": "2027-01-01",
+  "Stage": "ReadyForActivation"
+}

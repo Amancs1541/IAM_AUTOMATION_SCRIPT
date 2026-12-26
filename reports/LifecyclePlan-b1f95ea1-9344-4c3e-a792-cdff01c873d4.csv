@@ -1,0 +1,7 @@
+"EmployeeId","UPN","Department","Action","Groups","Result","Message"
+"RB1001","max.mueller@Cloverx123.onmicrosoft.com","Engineering","Joiner","SG-ALL-Employees;SG-DEPT-Engineering;SG-LIC-M365-BusinessPremium","Planned","No directory changes performed"
+"RB1002","anna.schmidt@Cloverx123.onmicrosoft.com","HR","Joiner","SG-ALL-Employees;SG-DEPT-HR;SG-LIC-M365-BusinessPremium","Planned","No directory changes performed"
+"RB1003","david.weber@Cloverx123.onmicrosoft.com","IT","Joiner","SG-ALL-Employees;SG-DEPT-IT;SG-LIC-M365-BusinessPremium","Planned","No directory changes performed"
+"RB1004","sarah.fischer@Cloverx123.onmicrosoft.com","Finance","Joiner","SG-ALL-Employees;SG-DEPT-Finance;SG-LIC-M365-BusinessPremium","Planned","No directory changes performed"
+"RB1005","daniel.wagner@Cloverx123.onmicrosoft.com","Sales","Joiner","SG-ALL-Employees;SG-DEPT-Sales;SG-LIC-M365-BusinessPremium","Planned","No directory changes performed"
+"RB1006","laura.becker@Cloverx123.onmicrosoft.com","Operations","Joiner","SG-ALL-Employees;SG-DEPT-Operations;SG-LIC-M365-BusinessPremium","Planned","No directory changes performed"

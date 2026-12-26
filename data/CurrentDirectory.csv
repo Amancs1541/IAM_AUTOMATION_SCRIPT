@@ -1,0 +1,7 @@
+﻿"EmployeeId,UserPrincipalName,Department,AccountEnabled"
+"RB1001,max.mueller@lab.example,Engineering,True"
+"RB1002,anna.schmidt@lab.example,HR,True"
+"RB1003,david.weber@lab.example,IT,True"
+"RB1004,sarah.fischer@lab.example,Finance,True"
+"RB1005,daniel.wagner@lab.example,Sales,True"
+"RB1006,laura.becker@lab.example,Operations,True"

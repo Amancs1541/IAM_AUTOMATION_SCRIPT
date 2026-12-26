@@ -1,5 +1,9 @@
 [CmdletBinding()]
-param()
+param(
+
+    [ValidateSet("CSV", "Graph")]
+    [string]$DirectorySource = "CSV"
+)
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
@@ -47,11 +51,35 @@ try {
         )
     )
 
-    $Directory = @(
-        Import-Csv (
-            Join-Path $ProjectRoot "data/CurrentDirectory.csv"
+    if ($DirectorySource -eq "Graph") {
+
+        $AllDirectoryUsers = @(
+            Get-RoboDirectoryUsers
         )
-    )
+
+        $Directory = @(
+            $AllDirectoryUsers |
+                Where-Object {
+                    $_.EmployeeId -match '^RB\d{4}$'
+                }
+        )
+
+        Write-AuditLog `
+            -LogPath $LogPath `
+            -RunId $RunId `
+            -Message "Live Graph directory retrieved"
+
+    }
+    else {
+
+        $Directory = @(
+            Import-Csv (
+                Join-Path $ProjectRoot "data/CurrentDirectory.csv"
+            )
+        )
+
+        $AllDirectoryUsers = $Directory
+    }
 
     $Settings = Get-Content (
         Join-Path $ProjectRoot "config/Settings.json"
@@ -111,7 +139,7 @@ if ($DuplicateHR.Count -gt 0 -or
 # -----------------------------------------
 
 $DirectoryIndex = @{}
-
+$CurrentUser = $null
 foreach ($User in $Directory) {
 
     if ([string]::IsNullOrWhiteSpace($User.EmployeeId)) {
@@ -122,7 +150,7 @@ foreach ($User in $Directory) {
 }
 
 $ExistingUPNs = @(
-    $Directory |
+    $AllDirectoryUsers |
         Select-Object -ExpandProperty UserPrincipalName
 )
 
@@ -176,6 +204,19 @@ foreach ($Employee in $Employees) {
         $Action = Get-LifecyclePlan `
             -Employee $Employee `
             -CurrentUser $CurrentUser
+
+        if (
+            $DirectorySource -eq "Graph" -and
+            $null -ne $CurrentUser
+        ) {
+
+            if (
+                $CurrentUser.UserType -ne "Member" -or
+                $CurrentUser.IsSynced -eq $true
+            ) {
+                $Action = "Review"
+            }
+        }
 
         # Preserve existing UPN
 

@@ -1,0 +1,6 @@
+{"Timestamp":"2026-12-26T18:01:12.4027695Z","RunId":"f64b007d-9ac6-4755-80ba-081cb2ff9e47","Level":"INFO","EmployeeId":"RB1007","Message":"Approved onboarding started"}
+{"Timestamp":"2026-12-26T18:01:13.0122682Z","RunId":"f64b007d-9ac6-4755-80ba-081cb2ff9e47","Level":"INFO","EmployeeId":"RB1007","Message":"Disabled account created"}
+{"Timestamp":"2026-12-26T18:01:13.5488217Z","RunId":"f64b007d-9ac6-4755-80ba-081cb2ff9e47","Level":"INFO","EmployeeId":"RB1007","Message":"Manager assignment submitted"}
+{"Timestamp":"2026-12-26T18:01:13.9284679Z","RunId":"f64b007d-9ac6-4755-80ba-081cb2ff9e47","Level":"INFO","EmployeeId":"RB1007","Message":"Approved group membership submitted"}
+{"Timestamp":"2026-12-26T18:01:14.2871559Z","RunId":"f64b007d-9ac6-4755-80ba-081cb2ff9e47","Level":"INFO","EmployeeId":"RB1007","Message":"Approved group membership submitted"}
+{"Timestamp":"2026-12-26T18:01:14.7029437Z","RunId":"f64b007d-9ac6-4755-80ba-081cb2ff9e47","Level":"INFO","EmployeeId":"RB1007","Message":"Onboarding preparation verified"}

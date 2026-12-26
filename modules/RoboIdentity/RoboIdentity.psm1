@@ -1,3 +1,130 @@
+function Invoke-RoboGraphGet {
+
+    [CmdletBinding()]
+    param(
+
+        [Parameter(Mandatory)]
+        [string]$Uri,
+
+        [ValidateRange(1, 5)]
+        [int]$MaxAttempts = 3
+    )
+
+    $ParsedUri = [uri]$Uri
+
+    if (
+        -not $ParsedUri.IsAbsoluteUri -or
+        $ParsedUri.Scheme -ne "https" -or
+        $ParsedUri.Host -ne "graph.microsoft.com" -or
+        -not $ParsedUri.IsDefaultPort
+    ) {
+        throw "Unexpected Graph endpoint"
+    }
+
+    for ($Attempt = 1; $Attempt -le $MaxAttempts; $Attempt++) {
+
+        try {
+
+            return Invoke-MgGraphRequest `
+                -Method GET `
+                -Uri $Uri `
+                -ErrorAction Stop
+
+        }
+        catch {
+
+            $Response = $_.Exception.Response
+
+            if ($null -eq $Response) {
+                throw
+            }
+
+            $StatusCode = [int]$Response.StatusCode
+
+            if (
+                $StatusCode -notin @(429, 500, 502, 503, 504) -or
+                $Attempt -eq $MaxAttempts
+            ) {
+                throw
+            }
+
+            $Delay = [math]::Pow(2, $Attempt)
+
+            $RetryAfter = $Response.Headers.RetryAfter
+
+            if ($RetryAfter -and $RetryAfter.Delta) {
+
+                $Delay = [math]::Max(
+                    1,
+                    $RetryAfter.Delta.TotalSeconds
+                )
+
+            }
+            elseif ($RetryAfter -and $RetryAfter.Date) {
+
+                $Delay = [math]::Max(
+                    1,
+                    ($RetryAfter.Date -
+                        [DateTimeOffset]::UtcNow).TotalSeconds
+                )
+            }
+
+            if ($Delay -gt 300) {
+                throw "Retry interval exceeds lab execution limit"
+            }
+
+            Write-Warning "Graph status $StatusCode. Retrying in $Delay seconds."
+
+            Start-Sleep -Seconds ([math]::Ceiling($Delay))
+        }
+    }
+}
+
+function Get-RoboDirectoryUsers {
+
+    [CmdletBinding()]
+    param()
+
+    if (-not (Get-MgContext)) {
+        throw "Microsoft Graph connection required"
+    }
+
+    $Properties = @(
+        "id",
+        "displayName",
+        "userPrincipalName",
+        "employeeId",
+        "department",
+        "jobTitle",
+        "usageLocation",
+        "accountEnabled",
+        "userType",
+        "onPremisesSyncEnabled"
+    )
+
+    $Users = @(
+        Get-MgUser `
+            -All `
+            -Property $Properties `
+            -ErrorAction Stop
+    )
+
+    foreach ($User in $Users) {
+
+        [pscustomobject]@{
+            ObjectId          = $User.Id
+            EmployeeId        = $User.EmployeeId
+            DisplayName       = $User.DisplayName
+            UserPrincipalName = $User.UserPrincipalName
+            Department        = $User.Department
+            JobTitle          = $User.JobTitle
+            UsageLocation     = $User.UsageLocation
+            AccountEnabled    = $User.AccountEnabled
+            UserType          = $User.UserType
+            IsSynced          = $User.OnPremisesSyncEnabled
+        }
+    }
+}
 
 function Test-EmployeeRecord {
 
@@ -323,5 +450,7 @@ Export-ModuleMember -Function @(
     "New-SecurePassword",
     "Write-AuditLog",
     "Get-LifecyclePlan",
-    "Get-DesiredGroups"
+    "Get-DesiredGroups",
+    "Invoke-RoboGraphGet",
+    "Get-RoboDirectoryUsers"
 )

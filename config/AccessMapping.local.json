@@ -1,0 +1,23 @@
+{
+  "Departments": {
+    "Finance": {
+      "GroupId": "5b5a56fd-94a7-48a8-9c58-87bfc7441723"
+    },
+    "Operations": {
+      "GroupId": "f4e819be-0faf-4387-b026-99ef07e4d405"
+    },
+    "IT": {
+      "GroupId": "fd10de10-141b-43ee-9ce2-129d3f6653ea"
+    },
+    "Engineering": {
+      "GroupId": "ee3a28a8-b0ac-474b-b041-defdab97492d"
+    },
+    "HR": {
+      "GroupId": "e9cec025-7094-48c1-b86c-06cd5161ba9a"
+    },
+    "Sales": {
+      "GroupId": "ea740fc4-f76c-4e39-bdca-89c23728c551"
+    }
+  },
+  "TenantId": "54b746bb-e169-4492-bc08-fd490ada20ac"
+}
