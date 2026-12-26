@@ -1,0 +1,2 @@
+{"Timestamp":"2026-12-26T11:25:10.6969063Z","RunId":"0f088c75-1f73-4df8-9b3f-2a97f03f1c82","Level":"INFO","EmployeeId":"","Message":"Lifecycle planning started"}
+{"Timestamp":"2026-12-26T11:25:10.7076255Z","RunId":"0f088c75-1f73-4df8-9b3f-2a97f03f1c82","Level":"ERROR","EmployeeId":"","Message":"Unable to initialize lifecycle engine"}

@@ -1,0 +1,9 @@
+{
+  "TenantDomain": "Cloverx123.onmicrosoft.com",
+  "CompanyName": "Demo Company",
+  "DefaultGroup": "SG-ALL-Employees",
+  "LicenseGroup": "SG-LIC-M365-BusinessPremium",
+  "AllowedUsageLocations": ["DE"],
+  "AllowedStatuses": ["Active", "Terminated"],
+  "PasswordLength": 24
+}

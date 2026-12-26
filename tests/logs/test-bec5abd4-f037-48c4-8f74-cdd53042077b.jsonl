@@ -1,0 +1,2 @@
+{"Timestamp":"2026-12-25T17:31:21.2608439Z","RunId":"bec5abd4-f037-48c4-8f74-cdd53042077b","Level":"INFO","EmployeeId":"RB1001","Message":"Employee validation completed"}
+{"Timestamp":"2026-12-25T17:31:21.2621631Z","RunId":"bec5abd4-f037-48c4-8f74-cdd53042077b","Level":"ERROR","EmployeeId":"RB1008","Message":"Unknown department"}

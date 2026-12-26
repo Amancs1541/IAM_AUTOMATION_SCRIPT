@@ -1,0 +1,20 @@
+{
+  "Engineering": {
+    "SecurityGroup": "SG-DEPT-Engineering"
+  },
+  "IT": {
+    "SecurityGroup": "SG-DEPT-IT"
+  },
+  "HR": {
+    "SecurityGroup": "SG-DEPT-HR"
+  },
+  "Finance": {
+    "SecurityGroup": "SG-DEPT-Finance"
+  },
+  "Sales": {
+    "SecurityGroup": "SG-DEPT-Sales"
+  },
+  "Operations": {
+    "SecurityGroup": "SG-DEPT-Operations"
+  }
+}

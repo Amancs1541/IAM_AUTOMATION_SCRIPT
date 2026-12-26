@@ -1,0 +1,7 @@
+EmployeeId,FirstName,LastName,Department,JobTitle,UsageLocation,Status
+RB1001,Max,Mueller,Engineering,Robotics Engineer,DE,Active
+RB1002,Anna,Schmidt,HR,HR Specialist,DE,Active
+RB1003,David,Weber,IT,System Administrator,DE,Active
+RB1004,Sarah,Fischer,Finance,Accountant,DE,Active
+RB1005,Daniel,Wagner,Sales,Sales Manager,DE,Active
+RB1006,Laura,Becker,Operations,Operations Engineer,DE,Active
