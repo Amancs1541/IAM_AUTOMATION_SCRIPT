@@ -1,0 +1,16 @@
+{"Timestamp":"2026-12-27T11:09:16.9885739Z","RunId":"292ce901-fe2e-45a0-ac53-0440def604d2","Level":"INFO","EmployeeId":"RB1001","Message":"HR-2027-101: Transfer started."}
+{"Timestamp":"2026-12-27T11:09:17.2282899Z","RunId":"292ce901-fe2e-45a0-ac53-0440def604d2","Level":"INFO","EmployeeId":"RB1001","Message":"HR-2027-101: Employee attributes updated."}
+{"Timestamp":"2026-12-27T11:09:17.5277580Z","RunId":"292ce901-fe2e-45a0-ac53-0440def604d2","Level":"INFO","EmployeeId":"RB1001","Message":"HR-2027-101: Manager assignment submitted."}
+{"Timestamp":"2026-12-27T11:09:17.5466014Z","RunId":"292ce901-fe2e-45a0-ac53-0440def604d2","Level":"INFO","EmployeeId":"RB1001","Message":"HR-2027-101: Adding group fd10de10-141b-43ee-9ce2-129d3f6653ea"}
+{"Timestamp":"2026-12-27T11:09:17.9387233Z","RunId":"292ce901-fe2e-45a0-ac53-0440def604d2","Level":"INFO","EmployeeId":"RB1001","Message":"HR-2027-101: Addition verified: fd10de10-141b-43ee-9ce2-129d3f6653ea"}
+{"Timestamp":"2026-12-27T11:09:18.4470043Z","RunId":"292ce901-fe2e-45a0-ac53-0440def604d2","Level":"INFO","EmployeeId":"RB1001","Message":"HR-2027-101: Core transfer verified. Licence and app review pending."}
+{"Timestamp":"2026-12-27T11:25:27.2352348Z","RunId":"ef77923f-b1f6-4766-8091-304221b1fb7d","Level":"INFO","EmployeeId":"RB1004","Message":"HR-2027-201: Containment started."}
+{"Timestamp":"2026-12-27T11:25:27.7025581Z","RunId":"ef77923f-b1f6-4766-8091-304221b1fb7d","Level":"INFO","EmployeeId":"RB1004","Message":"HR-2027-201: Account disable submitted."}
+{"Timestamp":"2026-12-27T11:25:29.4218821Z","RunId":"ef77923f-b1f6-4766-8091-304221b1fb7d","Level":"ERROR","EmployeeId":"RB1004","Message":"HR-2027-201: Session revocation did not report success."}
+{"Timestamp":"2026-12-27T11:27:25.9262902Z","RunId":"231ea8b7-7487-4936-9854-681f201da6aa","Level":"INFO","EmployeeId":"RB1004","Message":"HR-2027-201: Containment started."}
+{"Timestamp":"2026-12-27T11:27:26.3236724Z","RunId":"231ea8b7-7487-4936-9854-681f201da6aa","Level":"INFO","EmployeeId":"RB1004","Message":"HR-2027-201: Session revocation accepted."}
+{"Timestamp":"2026-12-27T11:27:26.5489950Z","RunId":"231ea8b7-7487-4936-9854-681f201da6aa","Level":"INFO","EmployeeId":"RB1004","Message":"HR-2027-201: Account disabled. Application session review required."}
+{"Timestamp":"2026-12-27T11:32:26.7707253Z","RunId":"76a30722-99b7-487f-8981-03d4999b09a4","Level":"INFO","EmployeeId":"RB1004","Message":"HR-2027-201: Managed access removed. Residual access and data review pending."}
+{"Timestamp":"2026-12-27T11:34:44.7803609Z","RunId":"cfb745e4-a95e-4601-b8ea-e9db22a57873","Level":"INFO","EmployeeId":"RB1004","Message":"HR-2027-201: Removing group 5c21d9cc-0bc4-44dc-88d4-f4256b3831f7"}
+{"Timestamp":"2026-12-27T11:34:45.3262043Z","RunId":"cfb745e4-a95e-4601-b8ea-e9db22a57873","Level":"INFO","EmployeeId":"RB1004","Message":"HR-2027-201: Removal verified: 5c21d9cc-0bc4-44dc-88d4-f4256b3831f7"}
+{"Timestamp":"2026-12-27T11:34:45.4818854Z","RunId":"cfb745e4-a95e-4601-b8ea-e9db22a57873","Level":"INFO","EmployeeId":"RB1004","Message":"HR-2027-201: Managed access removed. Residual access and data review pending."}

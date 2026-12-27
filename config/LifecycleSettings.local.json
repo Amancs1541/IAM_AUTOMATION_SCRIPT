@@ -1,0 +1,11 @@
+{
+  "TenantId": "54b746bb-e169-4492-bc08-fd490ada20ac",
+  "Targets": {
+    "RB1001": "d3f88ae2-08bc-4e6c-9cba-09f9a3ec1d87",
+    "RB1004": "c86927d9-f8e6-4561-b6e7-5b54e4df5839"
+  },
+  "OffboardingAccessGroupIds": [
+    "ee803f5e-41cd-400d-8c67-00aa67b5b645",
+    "5c21d9cc-0bc4-44dc-88d4-f4256b3831f7"
+  ]
+}

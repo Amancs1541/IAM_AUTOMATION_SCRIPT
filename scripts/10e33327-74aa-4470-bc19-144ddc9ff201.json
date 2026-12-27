@@ -1,0 +1,12 @@
+{
+  "RequestId": "10e33327-74aa-4470-bc19-144ddc9ff201",
+  "EmployeeId": "RB1001",
+  "Action": "Move",
+  "ApprovalStatus": "Approved",
+  "TicketId": "HR-2027-301",
+  "EffectiveAtUtc": "2026-12-27T00:00:00Z",
+  "ExpectedDepartment": "Engineering",
+  "Department": "IT",
+  "JobTitle": "IT Systems Administrator",
+  "ManagerEmployeeId": "RB1003"
+}

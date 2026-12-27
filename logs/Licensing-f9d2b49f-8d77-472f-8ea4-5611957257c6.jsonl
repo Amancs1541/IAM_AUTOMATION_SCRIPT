@@ -1,0 +1,3 @@
+{"Timestamp":"2026-12-26T20:37:58.5447519Z","RunId":"f9d2b49f-8d77-472f-8ea4-5611957257c6","Level":"INFO","EmployeeId":"RB1007","Message":"Licence allocation approved"}
+{"Timestamp":"2026-12-26T20:37:58.9189371Z","RunId":"f9d2b49f-8d77-472f-8ea4-5611957257c6","Level":"INFO","EmployeeId":"RB1007","Message":"Licence group membership submitted"}
+{"Timestamp":"2026-12-26T20:38:19.9075251Z","RunId":"f9d2b49f-8d77-472f-8ea4-5611957257c6","Level":"INFO","EmployeeId":"RB1007","Message":"Licence verification: Compliant"}

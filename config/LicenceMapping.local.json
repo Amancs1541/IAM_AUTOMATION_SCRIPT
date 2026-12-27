@@ -1,0 +1,28 @@
+{
+  "Profiles": {
+    "Engineering": {
+      "GroupId": "b32b0cb4-9f70-4c88-80bd-d61310606be7",
+      "SkuId": "05e9a617-0261-4cee-bb44-138d3ef5d965",
+      "DisabledPlanIds": [
+            "6f23d6a9-adbf-481c-8538-b4c095654487",
+            "d55411c9-cfff-40a9-87c7-240f14df7da5",
+            "f20fedf3-f3c3-43c3-8267-2bfdd51c0939",
+            "2b815d45-56e4-4e3a-b65c-66cb9175b560",
+            "0403bb98-9d17-4f94-b53e-eca56a7698a6",
+            "85704d55-2e73-47ee-93b4-4b8ea14db92b",
+            "882e1d05-acd1-4ccb-8708-6ee03664b117",
+            "94065c59-bc8e-4e8b-89e5-5138d471eaff",
+            "db4d623d-b514-490b-b7ef-8885eee514de",
+            "b088306e-925b-44ab-baa0-63291c629a91"
+        ],
+      "SkuPartNumber": "SPE_E3"
+    },
+    "IT": {
+      "GroupId": "b32b0cb4-9f70-4c88-80bd-d61310606be7",
+      "SkuId": "05e9a617-0261-4cee-bb44-138d3ef5d965",
+      "DisabledPlanIds": [],
+      "SkuPartNumber": "SPE_E3"
+    }
+  },
+  "TenantId": "54b746bb-e169-4492-bc08-fd490ada20ac"
+}

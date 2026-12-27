@@ -1,0 +1,6 @@
+"EmployeeId","DisplayName","Department","JobTitle","AccountEnabled","LicenceCount"
+"RB1004","admin.teams","IT",,"False","1"
+"RB1001","ceo","IT","IT Systems Administrator","True","1"
+"RB9001","Graph LabUser","IT","System Administrator","False","0"
+"RB1003","IT.manager",,,"True","0"
+"RB1007","Thomas Hoffmann","IT","IT Systems Administrator","False","1"
